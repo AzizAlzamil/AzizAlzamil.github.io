@@ -16,7 +16,7 @@ def page(slug,title,body,narrow=False):
 T="Abdulaziz Alzamil"
 def card(href,img,label,desc=""): return f'<a class="card" href="{href}.html"><div class="t{" cream" if img=="dallal-logo" else ""}"><img src="img/{img}.png" alt="{label}"></div><span>{label}</span>'+(f'<em>{desc}</em>' if desc else "")+'</a>'
 page("home",T,f'''<section class="hero"><div><p class="tag">$ whoami</p><h1 data-type>Hi, I'm Abdulaziz Alzamil</h1><p class="role">Electrical &amp; Computer Engineer</p><p>I build simple technology products that solve real problems.</p></div><img src="img/home-1.png" alt="Mantle app development"></section>
-<h2 class="center sec">Featured Projects</h2><div class="grid">{card("dallal","dallal-logo","Dallal")}{card("pimo","home-2","Pimo Focus Timer")}{card("kuwaitarchive","home-3","KuwaitArchive")}{card("mantle","home-4","Mantle")}{card("arduino","home-5","Golden Arduino")}</div>
+<h2 class="center sec">Featured Projects</h2><div class="grid">{card("dallal","dallal-logo","Dallal")}{card("pimo","home-2","Pimo Focus Timer")}{card("kuwaitarchive","home-3","KuwaitArchive")}</div>
 <p class="center" style="margin-top:56px">Other Projects Coming Soon...</p><p class="center">Get in touch at <a href="mailto:{E_}">{E_}</a></p>''')
 page("mantle",T+" - Mantle",proj("mantle","$ cat mantle.md","Mantle","A calm, private planner for the things you do every day and the things you're working towards.",
 [("Role","Design &amp; development, end to end"),("Built with","Flutter · Hive · local notifications"),("Languages","English · Arabic (RTL)")],
